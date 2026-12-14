@@ -75,18 +75,10 @@ python -m benchmark.scripts.benchmark --config benchmark/benchmark/full_comparis
 python -m benchmark.scripts.plot
 ```
 
-## My contribution (Auguste Calmanovic-Plescoff)
+## Authors
 
-- **Started the project**: initial Faiss indexing pipeline and repository structure.
-- **Integrated three libraries**: Spotify **Voyager**, Spotify **Annoy**, and the
-  graph-based **QSG-NGT**, which was evaluated and later dropped from the final comparison.
-- **Data normalization** in the dataset loader, plus work on the **exact ground-truth
-  computation** used to measure recall.
-- **Pareto-frontier analysis**: extraction and plotting of the optimal recall/QPS
-  configurations of each method.
-
-Co-author: [Yassine Fekih](https://github.com/yassinefkh). He handled the Faiss IVF-PQ,
-Faiss HNSW and hnswlib adapters, runner parallelization and the final visualizations.
+- Auguste Calmanovic-Plescoff
+- [Yassine Fekih](https://github.com/yassinefkh)
 
 ## Tech stack
 
