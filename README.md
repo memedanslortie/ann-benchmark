@@ -1,9 +1,9 @@
 # Approximate Nearest Neighbor Search: A Benchmark
 
-> Master's project, Big Data course, Université Paris Cité (2025). Team of 2.
+> Master's project, Big Data course, Université Paris Cité (2025).
 
 A configurable benchmarking framework comparing five **Approximate Nearest Neighbor (ANN)**
-libraries on standard [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) datasets.
+indexes from four libraries on standard [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) datasets.
 It measures the **recall vs. throughput** trade-off over large hyper-parameter grids and
 extracts the Pareto frontier of each method.
 
